@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Jacob Joseph Erishlo - Software Developer, Data Analyst & Graphic Designer">
+    <meta name="author" content="Jacob Joseph Erishlo">
+    
+    <!-- Security Headers -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com https://use.fontawesome.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com https://use.fontawesome.com; img-src 'self' data: https:; connect-src 'self'">
+    
+    <title>Jacob Joseph Erishlo - Professional Portfolio</title>
+    
+    <!-- Fixed Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo-container" aria-label="Home">
+                <img src="pictures/teberian.png" alt="Jacob Joseph Erishlo Logo" class="rounded-logo" width="40" height="40">
+                <div class="logo-text">Jacob Joseph <span>Erishlo</span></div>
+            </a>
+            
+            <nav id="main-nav">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#projects" class="nav-link" data-page="projects">Projects</a></li>
+                    <li><a href="#about" class="nav-link" data-page="about">About Me</a></li>
+                    <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+                    <li><a href="https://wa.me/254796400227" target="_blank" rel="noopener noreferrer" class="hire-me-btn"><i class="fab fa-whatsapp"></i><span>Hire Me</span></a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <div class="social-icons">
+                    <a href="https://github.com/jacobjosep" target="_blank" rel="noopener noreferrer" data-platform="GitHub" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/Jacob Joseph Erishlo" target="_blank" rel="noopener noreferrer" data-platform="LinkedIn" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://twitter.com/Jacob_Joseph_E" target="_blank" rel="noopener noreferrer" data-platform="Twitter" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://instagram.com/jacobjoseph508" target="_blank" rel="noopener noreferrer" data-platform="Instagram" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <!-- Hero Section -->
+        <div class="hero">
+            <div class="container hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-rocket"></i>
+                    <span>Tech Enthusiast & Software Developer</span>
+                </div>
+                
+                <h1 class="hero-title">Hi, I'm Jacob Joseph Erishlo</h1>
+                <p class="hero-subtitle">I'm a Tech Enthusiast passionate about Software Development, Artificial Intelligence, Data Analysis and Graphic Design.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="nav-link" data-page="projects">
+                       <i class="fas fa-arrow-right"></i>
+                       View My Work
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <div class="section section-light">
+            <div class="container">
+                <h2 class="section-title">What I Do</h2>
+                <p class="section-subtitle">I offer a range of services to help bring your digital ideas to life</p>
+                
+                <div class="services-grid">
+                    <div class="card service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Software Development</h3>
+                        <p>Building robust and scalable applications using modern technologies and best practices.</p>
+                    </div>
+                    
+                    <div class="card service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Data Analysis</h3>
+                        <p>Transforming raw data into actionable insights through advanced analytics and visualization.</p>
+                    </div>
+                    
+                    <div class="card service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>Graphic Design</h3>
+                        <p>Creating visually appealing designs that communicate your message effectively.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Page -->
+    <section id="projects" class="page">
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">My Projects</h2>
+                <p class="section-subtitle">Here are some of the projects I've worked on that showcase my skills and experience</p>
+                
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="data">Data Analysis</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+                
+                <div class="projects-grid">
+                    <div class="card project-card" data-category="web">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="E-commerce Website" class="project-image" loading="lazy">
+                            <div class="project-overlay">
+                                <h3 class="project-title">E-commerce Platform</h3>
+                                <p class="project-desc">A full-featured online store with payment integration and inventory management.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">React</span>
+                                    <span class="project-tag">Node.js</span>
+                                    <span class="project-tag">MongoDB</span>
+                                </div>
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card project-card" data-category="data">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Data Visualization" class="project-image" loading="lazy">
+                            <div class="project-overlay">
+                                <h3 class="project-title">Sales Analytics Dashboard</h3>
+                                <p class="project-desc">Interactive dashboard for visualizing sales data and business metrics.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">Python</span>
+                                    <span class="project-tag">Tableau</span>
+                                    <span class="project-tag">SQL</span>
+                                </div>
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card project-card" data-category="design">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="UI Design" class="project-image" loading="lazy">
+                            <div class="project-overlay">
+                                <h3 class="project-title">Mobile App UI Design</h3>
+                                <p class="project-desc">Modern and intuitive user interface for a fitness tracking application.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">Figma</span>
+                                    <span class="project-tag">UI/UX</span>
+                                    <span class="project-tag">Prototyping</span>
+                                </div>
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card project-card" data-category="web">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Project Management Tool" class="project-image" loading="lazy">
+                            <div class="project-overlay">
+                                <h3 class="project-title">Project Management Tool</h3>
+                                <p class="project-desc">Collaborative platform for teams to manage tasks and projects efficiently.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">Vue.js</span>
+                                    <span class="project-tag">Firebase</span>
+                                    <span class="project-tag">Tailwind CSS</span>
+                                </div>
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card project-card" data-category="data">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Customer Churn Prediction" class="project-image" loading="lazy">
+                            <div class="project-overlay">
+                                <h3 class="project-title">Customer Churn Prediction</h3>
+                                <p class="project-desc">Machine learning model to predict customer churn for a telecom company.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">Python</span>
+                                    <span class="project-tag">Scikit-learn</span>
+                                    <span class="project-tag">Pandas</span>
+                                </div>
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card project-card" data-category="design">
+                        <div class="project-image-container">
+                            <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Brand Identity" class="project-image" loading="lazy">
+                            <div class="project-overlay">
+                                <h3 class="project-title">Brand Identity Design</h3>
+                                <p class="project-desc">Complete brand identity package for a startup including logo and guidelines.</p>
+                                <div class="project-tags">
+                                    <span class="project-tag">Illustrator</span>
+                                    <span class="project-tag">Branding</span>
+                                    <span class="project-tag">Logo Design</span>
+                                </div>
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page">
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know more about my background, skills, and experience</p>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>I create digital solutions that make an impact</h3>
+                        <p>Hello! I'm Jacob Joseph Erishlo, a passionate tech enthusiast with expertise in software development, data analysis, and graphic design. I enjoy turning complex problems into simple, beautiful, and intuitive solutions.</p>
+                        <p>With over 5 years of experience in the tech industry, I've worked on a variety of projects for clients across different sectors. My approach combines technical expertise with creative thinking to deliver solutions that exceed expectations.</p>
+                        
+                        <div class="skills">
+                            <span class="skill">PHP</span>
+                            <span class="skill">JavaScript</span>
+                            <span class="skill">React</span>
+                            <span class="skill">Node.js</span>
+                            <span class="skill">Python</span>
+                            <span class="skill">Data Visualization</span>
+                            <span class="skill">UI/UX Design</span>
+                            <span class="skill">SQL</span>
+                            <span class="skill">MongoDB</span>
+                            <span class="skill">Figma</span>
+                            <span class="skill">Tableau</span>
+                        </div>
+                        
+                        <<div class="hero-buttons" style="margin-top: 30px;">
+    <a href="https://wa.me/254796400227" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+        <i class="fab fa-whatsapp"></i> Get In Touch
+    </a>
+    
+    <button id="download-cv" class="btn btn-primary cv-download-btn">
+        <i class="fas fa-download"></i> Download CV
+    </button>
+</div>
+                    </div>
+                    
+                    <div class="about-image">
+                        <img src="pictures/jac.png" alt="Jacob Joseph Erishlo" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Page -->
+    <section id="contact" class="page">
+        <div class="section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to start your next project? Let's talk about how we can work together</p>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <h3>Let's Connect</h3>
+                            <p>I'm always interested in new opportunities, collaborations, and interesting projects. Feel free to reach out!</p>
+                            
+                            <div class="contact-methods">
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Email</h4>
+                                        <p>hydratech438@gmail.com</p>
+                                        <span>I'll respond within 24 hours</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Phone</h4>
+                                        <p>+254796400227</p>
+                                        <span>Mon-Fri from 9am to 6pm</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Location</h4>
+                                        <p>Kiambu - Thika, near MKU main Campus</p>
+                                        <span>Available for remote work worldwide</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="social-links">
+                                <h4>Follow Me</h4>
+                                <div class="social-icons">
+                                    <a href="https://github.com/jacobjosep" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://linkedin.com/in/Jacob Joseph Erishlo" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="https://twitter.com/Jacob_Joseph_E" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="https://instagram.com/jacobjoseph508" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <div class="card contact-form-card">
+                            <h3>Send Me a Message</h3>
+                            <form id="contactForm" class="contact-form">
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" class="form-input" required minlength="2" maxlength="50">
+                                    <span class="error-message" id="name-error"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" class="form-input" required>
+                                    <span class="error-message" id="email-error"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="subject">Subject *</label>
+                                    <input type="text" id="subject" name="subject" class="form-input" required minlength="5" maxlength="100">
+                                    <span class="error-message" id="subject-error"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message">Your Message *</label>
+                                    <textarea id="message" name="message" class="form-input" rows="5" required minlength="10" maxlength="1000"></textarea>
+                                    <span class="error-message" id="message-error"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="newsletter" name="newsletter">
+                                        <label for="newsletter">Subscribe to my newsletter for updates</label>
+                                    </div>
+                                </div>
+                                
+                                <!-- Anti-spam honeypot -->
+                                <div class="honeypot">
+                                    <label for="website">Leave this field empty</label>
+                                    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Send Message
+                                </button>
+                                
+                                <div id="form-status" class="form-status"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Contact Options -->
+                <div class="quick-contact">
+                    <h3 class="quick-contact-title">Quick Contact Options</h3>
+                    <div class="quick-contact-buttons">
+                        <a href="https://wa.me/254796400227" target="_blank" rel="noopener noreferrer" class="quick-contact-btn whatsapp-btn">
+                            <i class="fab fa-whatsapp"></i>
+                            WhatsApp Me
+                        </a>
+                        <a href="mailto:hydratech438@gmail.com" class="quick-contact-btn email-btn">
+                            <i class="fas fa-envelope"></i>
+                            Send Email
+                        </a>
+                        <a href="tel:+254796400227" class="quick-contact-btn phone-btn">
+                            <i class="fas fa-phone"></i>
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Jacob Joseph Erishlo</h4>
+                    <p>A passionate tech enthusiast specializing in software development, data analysis, and graphic design, creating digital solutions that make an impact.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                        <li><a href="#projects" class="nav-link" data-page="projects">Projects</a></li>
+                        <li><a href="#about" class="nav-link" data-page="about">About Me</a></li>
+                        <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>hydratech438@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+254796400227</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kiambu -Thika, near MKU main Campus</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to my newsletter for the latest updates and projects.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                        <button type="submit" class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© <span id="current-year">2023</span> Jacob Joseph Erishlo | Teberian Tech Hub. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart" style="color: #64ffda;"></i> for the future</p>
+                <div class="footer-social">
+                    <a href="https://github.com/jacobjosep" target="_blank" rel="noopener noreferrer" data-platform="GitHub" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/Jacob Joseph Erishlo" target="_blank" rel="noopener noreferrer" data-platform="LinkedIn" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://twitter.com/Jacob_Joseph_E" target="_blank" rel="noopener noreferrer" data-platform="Twitter" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://instagram.com/jacobjoseph508" target="_blank" rel="noopener noreferrer" data-platform="Instagram" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <button id="scroll-top" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner">
+        <div class="spinner-container">
+            <div class="spinner-orbital">
+                <div class="spinner-circle"></div>
+                <div class="spinner-circle"></div>
+                <div class="spinner-circle"></div>
+            </div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Security Script -->
+    <script src="security.js"></script>
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
